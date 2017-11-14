@@ -1,5 +1,5 @@
 
-## TWEEN COMMON SETTINGS.
+#TWEEN COMMON SETTINGS.
 ### enable
 Tweens which are enabled in the inspector will start to play automatically. Disable the tween to have it not play.
 Manually enabling the tween in the inspector will also activate it, and conversely disabling the component will stop the playback
