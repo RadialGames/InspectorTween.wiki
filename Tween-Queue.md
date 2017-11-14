@@ -1,6 +1,8 @@
 # About
 Tween Queue is usefull when multiple tweens may be needed to be played simultaneously and called in an organized manner.
+
 You can set up several groups of tweens, but you may find you need to open two inspector pannels and lock the one with the tween queue on it to effectively assign the tweens if you have several on a targeted object.
+
 Tweens can be forced to have a particular time length or to be reversed.
 
 # Parameters
