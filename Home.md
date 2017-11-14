@@ -17,7 +17,7 @@ Please feel free to extend the base classes as needed to fit the needs of your p
 
 [[Common Settings]]
 
-** Details of Interfaces Specific to their type **
+**Details of Interfaces Specific to their type**
 
 [[TweenPosition (Tween Move)]]
 
@@ -25,5 +25,6 @@ Please feel free to extend the base classes as needed to fit the needs of your p
 
 [[TweenColor]]
 
+### Helper Scripts
 
 [[Tween Queue]]
