@@ -10,8 +10,12 @@ It is built to be as useful as possible without the need to add code triggers, b
 Please feel free to extend the base classes as needed to fit the needs of your particular project, or if you find some useful base functionality, or bugs, please contribute or contact me
 
 [[About]]
-[[TweenPosition]]
+
+[[TweenPosition (Tween Move)]]
+
 [[TweenRotation]]
+
 [[TweenColor]]
+
 
 [[Tween Queue]]
