@@ -17,6 +17,7 @@ If you intent to rotate over 360 degrees you will need to add midpoint steps.
 Will interpolate with [Quaternion.Slerp](https://docs.unity3d.com/ScriptReference/Quaternion.Slerp.html) between values converted to Quaternion equivalents
 If you intent to rotate over 360 degrees you will need to add midpoint steps.
 
-#Move Rotations
+## Move Rotations
+
 Rotation per Axis in local space
 Rotations are evenly distributed over the vertical axis of Interpolation.
