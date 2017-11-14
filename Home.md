@@ -12,9 +12,13 @@ Please feel free to extend the base classes as needed to fit the needs of your p
 [[About]]
 
 ###Tweens
-**All Tweens will use the interface specified here
+
+**All Tweens will use the interface specified here**
+
 [[Common Settings]]
+
 ** Details of Interfaces Specific to their type **
+
 [[TweenPosition (Tween Move)]]
 
 [[TweenRotation]]
