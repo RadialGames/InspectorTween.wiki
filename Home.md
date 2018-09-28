@@ -23,8 +23,31 @@ Please feel free to extend the base classes as needed to fit the needs of your p
 
 [[TweenRotation]]
 
+[[TweenScale]]
+
 [[TweenColor]]
+
+[[TweenColorRotation]]
+
+[[TweenSprite]]
+
+[[TweenProperty]]
 
 ### Helper Scripts
 
 [[Tween Queue]]
+
+### FAQ
+
+There's something I want to tween that isn't covered here, can I use Inspector Tween to magically do that somehow?
+
+  Inspector Tween was designed to be easily extended if you know even a little bit of C#
+
+
+### Design Pillars 
+
+When I started coding Inspector Tween I had certain goals
+
+-Do not make any custom editor that hides new parameters added in code. As such one should be able to add new variables and functionality without needing to mess with any Editor scripts.
+
+-
