@@ -9,17 +9,16 @@ See page : [[Common Settings]]
 ### Target Transform
 If left empty, will be set to the transform of the game object that the component is on, otherwise will set position of specified transform.
 
-### Start Relative
-if selected, specified position values will be considered an addition to the initial local position of the targeted transform on script Awake
-
-### End is Relative Offset From Start
-if selected the last position in the array will be considered an offset from initial position
+### Transform Mode
+Absolute Local - Values listed are absolute in relation to parent object
+Relative Local - Values listed are relative to 'initial' value set at Awake, or set via scripting.
+Manual Debug Set - Set the flags in the debug inspector to either set only the start or end value as relative. Results may vary
 
 ### Add Random to Targets
 (default x=-1 y=-1 z=-1)
 Any value less than or equal to '0' will be considered 'off' for that axis.
 Will +/- value to the specified positions, random per loop.
 
-### Scale Positions
+### Scales
 Array of positions over which to lerp
 All positions are applied in local object space.
