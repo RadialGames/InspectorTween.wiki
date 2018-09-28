@@ -1,4 +1,9 @@
 # About
+
+All tween classes use the same set of common settings.
+
+See page : [[Common Settings]]
+
 TweenColor should be able to tween the color of just about anything that has a 'color' value assigned to it.
 It currently supports 
 * Sprites 
@@ -8,6 +13,7 @@ It currently supports
 * Lights 
 * TextMesh
 * Canvas (alpha only)
+* TextMeshPro UI ( and all MaskableGraphic extended classes)
 
 # Parameters
 ### Use Material
