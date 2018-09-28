@@ -19,7 +19,7 @@ Please feel free to extend the base classes as needed to fit the needs of your p
 
 **Details of Interfaces Specific to their type**
 
-[[TweenPosition (Tween Move)]]
+[[TweenPosition]]
 
 [[TweenRotation]]
 
