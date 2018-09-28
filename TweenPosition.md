@@ -1,6 +1,9 @@
 # About
 Tween Position will adjust the local postion of objects
 
+All tween classes use the same set of common settings.
+See page : [[Common Settings]]
+
 # Parameters
 ### Target Transform
 If left empty, will be set to the transform of the game object that the component is on, otherwise will set position of specified transform.
