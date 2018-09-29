@@ -11,7 +11,11 @@ Set the colour on a material, or instead assign to color property if available.
 
 ### Material Property
 
-name of the material property to set. If using supplied shader, use "_MatrixYIQ" as the property name
+name of the material property to set. 
+
+Should be the name of a Color property on a material. (usually *_Color*)
+
+If using * Set Matrix * and supplied Shader, use "_MatrixYIQ" as the property name
 
 ### Don't Instance Material
 
@@ -34,3 +38,7 @@ YUV BlendExperiment uses YUV space, [Wikipedia Link](https://en.wikipedia.org/wi
 Values with hue rotation (0-360 degrees) Saturation 0-1 and Value 0-1.
 
 Saturation and Value do work outside the 0-1 range.
+
+### Set Matrix
+
+Send the materix to the shader to do the rotation there. Usefull if wanting to apply to the colours on a texture.
