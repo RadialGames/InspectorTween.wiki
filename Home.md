@@ -30,6 +30,8 @@ Please feel free to extend the base classes as needed to fit the needs of your p
 
 [[TweenColor]]
 
+[[TweenMaterialFloat]]
+
 [[TweenColorRotation]]
 
 [[TweenSprite]]
