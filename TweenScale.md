@@ -1,5 +1,5 @@
 # About
-Tween Position will adjust the local scale of objects
+Tween Scale will adjust the local scale of objects
 
 All tween classes use the same set of common settings.
 
