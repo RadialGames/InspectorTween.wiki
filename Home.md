@@ -42,15 +42,33 @@ Please feel free to extend the base classes as needed to fit the needs of your p
 
 ### FAQ
 
-There's something I want to tween that isn't covered here, can I use Inspector Tween to magically do that somehow?
+**There's something I want to tween that isn't covered here, can I use Inspector Tween to magically do that somehow?**
 
   Inspector Tween was designed to be easily extended if you know even a little bit of C#
+
+**Will you upgrade Inspector Tween to the new Entity Component System (ECS) style so that it will be super efficient and threaded and all that?**
+
+ Maybe? If I do, it will likely either be in a branch or in a new project. I think the variables can all be upgraded without breaking old versions, and I'll keep that if I can, but ECS is still in development and I'll have to wait and gain experience working in that way for it.
+
+**I want to do this really complex animation with logic etc, Should I use Inspector Tween instead of Mechanim?**
+
+No
+
+**XXX on the asset store is way better than Inspector Tween, why wouldn't I just use that?**
+
+Feel free! I use Inspector Tween because I set it up the way I like to work. I've been iterating and growing it for several years now.
 
 
 ### Design Pillars 
 
 When I started coding Inspector Tween I had certain goals
 
--Do not make any custom editor that hides new parameters added in code. As such one should be able to add new variables and functionality without needing to mess with any Editor scripts.
+* Do not make any custom editor that hides new parameters added in code. As such one should be able to add new variables and functionality without needing to mess with any Editor scripts.
 
--
+* Reduce the need for a load of Animation files laying around
+
+* Keep it open, editable and as extensible as possible
+
+* Try really hard not to break anything as I upgrade and add to it.
+
+* Get better at coding and stop writing so many little one off coroutines
