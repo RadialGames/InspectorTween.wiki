@@ -18,12 +18,12 @@ Should be the name of a Color property on a material. (usually *_Color*)
 If using * Set Matrix * and supplied Shader, use "_MatrixYIQ" as the property name
 
 ### Don't Instance Material
-
-typical behaviour is to make an instance of the material to adjust with this tween that is then assigned to the applicable renderer. If multiple tweens are doing this, then the materials may not be assigned to the renderer.
+Script will typically create and assign a new instance of a material to tween. Select this if this is not desired behaviour. If you've set multiple 'TweenColor' components on an object, you will only want the first Component to do this instancing.
 
 ### Force Set Material
-
-if force set material is active, tween will act on material directly. Otherwise will work on renderer.sharedMaterial
+Script typically sets color on 'renderer.sharedMaterial'
+Select this if you want to force the script to set referenced 'material' instead
+This is especially used if setting some things up by script
 
 ### Colour Space
 
